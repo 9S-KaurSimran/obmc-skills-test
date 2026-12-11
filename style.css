@@ -1,0 +1,303 @@
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #1e293b;
+
+    /* Campus Background Image with a soft tint for readability */
+    background-image: 
+        linear-gradient(rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.45)),
+        url('url(../../../../Pictures/campus-bg.jpg)');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Minimalist Top Navbar */
+.navbar {
+    background: rgba(15, 23, 42, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 14px 32px;
+}
+
+.nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.brand-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #0b6477;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-text {
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+}
+
+/* Pill Search Bar */
+.search-bar {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    padding: 4px 4px 4px 16px;
+}
+
+.search-bar input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-size: 0.85rem;
+    width: 180px;
+}
+
+.search-bar input::placeholder {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.search-bar button {
+    background: #0b6477;
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    padding: 7px 16px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.search-bar button:hover {
+    background: #084c5b;
+}
+
+/* Main Content Layout */
+.main-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 24px;
+}
+
+.content-grid {
+    width: 100%;
+    max-width: 1140px;
+    display: grid;
+    grid-template-columns: 1.25fr 0.85fr;
+    gap: 32px;
+    align-items: start;
+}
+
+/* Frosted Glass Cards */
+.glass-card {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+}
+
+.card-header {
+    margin-bottom: 24px;
+}
+
+.eyebrow {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    color: #0b6477;
+    margin-bottom: 6px;
+}
+
+.card-header h1,
+.card-header h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #0f172a;
+    letter-spacing: -0.4px;
+}
+
+/* Minimalist Table */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead th {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #64748b;
+    padding: 0 12px 14px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr {
+    border-bottom: 1px solid rgba(226, 232, 240, 0.7);
+    transition: background-color 0.15s ease;
+}
+
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+tbody td {
+    padding: 16px 12px;
+    font-size: 0.9rem;
+    color: #334155;
+}
+
+tbody td.day {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.dept-pill {
+    display: inline-block;
+    background: rgba(11, 100, 119, 0.1);
+    color: #0b6477;
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 5px 12px;
+    border-radius: 999px;
+}
+
+/* Minimalist Contact Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input-group label {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: #334155;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 11px 14px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.88rem;
+    color: #0f172a;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #0b6477;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(11, 100, 119, 0.12);
+}
+
+.input-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    margin-top: 6px;
+    background: #0b6477;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 13px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.submit-btn:hover {
+    background: #084c5b;
+    transform: translateY(-1px);
+}
+
+/* Footer */
+.footer {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(10px);
+    color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    padding: 16px;
+    font-size: 0.8rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .search-bar input {
+        width: 110px;
+    }
+    .glass-card {
+        padding: 24px;
+    }
+}
